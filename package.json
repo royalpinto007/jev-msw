@@ -100,7 +100,8 @@
     "provenance": true
   },
   "overrides": {
-    "esbuild": "0.28.2"
+    "esbuild": "0.28.2",
+    "minimatch": "11.0.27"
   },
   "devDependencies": {
     "@arethetypeswrong/cli": "^0.18.5",
